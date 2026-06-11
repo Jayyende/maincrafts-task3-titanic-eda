@@ -62,7 +62,16 @@ Titanic Dataset (Kaggle)
 
 ### Conclusion
 
-![Conclusion](conclusion.png)
+This project performed a Mini Exploratory Data Analysis (EDA) on the Titanic dataset.
+
+The analysis included:
+  Data Cleaning
+  Missing Value Imputation
+  GroupBy Analysis
+  Feature Engineering (Family Size)
+  Data Visualization
+  Insight Generation
+The findings demonstrated how age, embarkation port, and family size influenced passenger survival. Visualizations helped uncover important trends and supported data-driven conclusions.
 
 ## Author
 
